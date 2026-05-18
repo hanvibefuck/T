@@ -1,0 +1,128 @@
+{
+  "abilities": [
+    {
+      "ability_id": "shield_bash",
+      "name": "Shield Bash",
+      "description": "Slams target with shield, dealing damage and stunning.",
+      "target_type": "current_target",
+      "effects": [
+        {"type": "damage", "value": 150, "scaling_ad": 0.5, "scaling_ap": 0},
+        {"type": "stun", "duration": 1.5}
+      ]
+    },
+    {
+      "ability_id": "backstab",
+      "name": "Backstab",
+      "description": "Strikes from behind dealing critical damage.",
+      "target_type": "current_target",
+      "effects": [
+        {"type": "damage", "value": 200, "scaling_ad": 1.2, "scaling_ap": 0}
+      ]
+    },
+    {
+      "ability_id": "fire_arrow",
+      "name": "Fire Arrow",
+      "description": "Shoots a flaming arrow that burns the target.",
+      "target_type": "farthest_enemy",
+      "cast_range": 5,
+      "effects": [
+        {"type": "damage", "value": 100, "scaling_ap": 0.8},
+        {"type": "burn_dot", "value": 40, "duration": 3.0, "tick_interval": 1.0}
+      ]
+    },
+    {
+      "ability_id": "healing_wave",
+      "name": "Healing Wave",
+      "description": "Heals the lowest HP ally.",
+      "target_type": "lowest_hp_ally",
+      "effects": [
+        {"type": "heal", "value": 200, "scaling_ap": 1.0}
+      ]
+    },
+    {
+      "ability_id": "rage",
+      "name": "Rage",
+      "description": "Enters a rage, gaining massive attack speed.",
+      "target_type": "self",
+      "effects": [
+        {"type": "buff_attack_speed", "value": 80, "duration": 5.0}
+      ]
+    },
+    {
+      "ability_id": "blizzard",
+      "name": "Blizzard",
+      "description": "Conjures a blizzard around target, damaging and slowing all enemies.",
+      "target_type": "aoe_around_target",
+      "effects": [
+        {"type": "damage", "value": 180, "scaling_ap": 1.2, "radius": 2, "max_targets": 4},
+        {"type": "slow", "value": 0.3, "duration": 2.0, "radius": 2, "max_targets": 4}
+      ]
+    },
+    {
+      "ability_id": "fortify",
+      "name": "Fortify",
+      "description": "Shields self and nearby allies.",
+      "target_type": "aoe_around_self",
+      "effects": [
+        {"type": "shield", "value": 300, "scaling_ap": 0.5, "duration": 4.0, "radius": 2, "max_targets": 3}
+      ]
+    },
+    {
+      "ability_id": "phantom_strike",
+      "name": "Phantom Strike",
+      "description": "Dashes through target, dealing damage to all enemies in path.",
+      "target_type": "farthest_enemy",
+      "effects": [
+        {"type": "damage", "value": 250, "scaling_ad": 1.0, "max_targets": 3}
+      ]
+    },
+    {
+      "ability_id": "totems",
+      "name": "Spirit Totems",
+      "description": "Summons totems that heal allies over time.",
+      "target_type": "all_allies",
+      "effects": [
+        {"type": "heal", "value": 80, "scaling_ap": 0.3, "max_targets": 99}
+      ]
+    },
+    {
+      "ability_id": "dragon_breath",
+      "name": "Dragon Breath",
+      "description": "Breathes fire in a cone, burning all enemies hit.",
+      "target_type": "aoe_around_target",
+      "effects": [
+        {"type": "damage", "value": 300, "scaling_ap": 1.5, "radius": 2, "max_targets": 5},
+        {"type": "burn_dot", "value": 60, "duration": 4.0, "tick_interval": 1.0, "radius": 2, "max_targets": 5}
+      ]
+    },
+    {
+      "ability_id": "thunder_slam",
+      "name": "Thunder Slam",
+      "description": "Slams the ground with lightning, stunning nearby enemies.",
+      "target_type": "aoe_around_self",
+      "effects": [
+        {"type": "damage", "value": 250, "scaling_ad": 0.8, "radius": 1, "max_targets": 4},
+        {"type": "stun", "duration": 2.0, "radius": 1, "max_targets": 4}
+      ]
+    },
+    {
+      "ability_id": "void_strike",
+      "name": "Void Strike",
+      "description": "Attacks with void energy, dealing true-scaling damage.",
+      "target_type": "lowest_hp_enemy",
+      "effects": [
+        {"type": "damage", "value": 400, "scaling_ad": 1.5}
+      ]
+    },
+    {
+      "ability_id": "divine_intervention",
+      "name": "Divine Intervention",
+      "description": "Heals all allies and grants shields.",
+      "target_type": "all_allies",
+      "effects": [
+        {"type": "heal", "value": 250, "scaling_ap": 1.0, "max_targets": 99},
+        {"type": "shield", "value": 200, "scaling_ap": 0.5, "duration": 5.0, "max_targets": 99}
+      ]
+    }
+  ]
+}

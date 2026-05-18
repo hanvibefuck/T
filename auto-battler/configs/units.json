@@ -1,0 +1,147 @@
+{
+  "units": [
+    {
+      "config_id": "iron_knight",
+      "name": "Iron Knight",
+      "tier": 1,
+      "origin": "Kingdom",
+      "class": "Knight",
+      "traits": ["Kingdom", "Knight"],
+      "ability_id": "shield_bash",
+      "ai_behavior": "frontliner",
+      "stats": {"hp": 650, "ad": 55, "armor": 40, "mr": 25, "as": 0.6, "range": 1, "mana": 70}
+    },
+    {
+      "config_id": "shadow_blade",
+      "name": "Shadow Blade",
+      "tier": 1,
+      "origin": "Shadow",
+      "class": "Assassin",
+      "traits": ["Shadow", "Assassin"],
+      "ability_id": "backstab",
+      "ai_behavior": "assassin",
+      "stats": {"hp": 450, "ad": 65, "armor": 20, "mr": 20, "as": 0.8, "range": 1, "mana": 50}
+    },
+    {
+      "config_id": "flame_archer",
+      "name": "Flame Archer",
+      "tier": 1,
+      "origin": "Elemental",
+      "class": "Ranger",
+      "traits": ["Elemental", "Ranger"],
+      "ability_id": "fire_arrow",
+      "ai_behavior": "sniper",
+      "stats": {"hp": 450, "ad": 55, "ap": 20, "armor": 15, "mr": 20, "as": 0.75, "range": 3, "mana": 60}
+    },
+    {
+      "config_id": "spirit_healer",
+      "name": "Spirit Healer",
+      "tier": 1,
+      "origin": "Spirit",
+      "class": "Mystic",
+      "traits": ["Spirit", "Mystic"],
+      "ability_id": "healing_wave",
+      "ai_behavior": "support",
+      "stats": {"hp": 500, "ad": 35, "ap": 50, "armor": 20, "mr": 30, "as": 0.6, "range": 2, "mana": 80}
+    },
+    {
+      "config_id": "berserker",
+      "name": "Berserker",
+      "tier": 1,
+      "origin": "Wild",
+      "class": "Warrior",
+      "traits": ["Wild", "Warrior"],
+      "ability_id": "rage",
+      "ai_behavior": "frontliner",
+      "stats": {"hp": 600, "ad": 60, "armor": 30, "mr": 20, "as": 0.7, "range": 1, "mana": 60}
+    },
+    {
+      "config_id": "frost_mage",
+      "name": "Frost Mage",
+      "tier": 2,
+      "origin": "Elemental",
+      "class": "Sorcerer",
+      "traits": ["Elemental", "Sorcerer"],
+      "ability_id": "blizzard",
+      "ai_behavior": "default",
+      "stats": {"hp": 500, "ad": 40, "ap": 70, "armor": 20, "mr": 30, "as": 0.6, "range": 3, "mana": 90}
+    },
+    {
+      "config_id": "royal_guard",
+      "name": "Royal Guard",
+      "tier": 2,
+      "origin": "Kingdom",
+      "class": "Knight",
+      "traits": ["Kingdom", "Knight"],
+      "ability_id": "fortify",
+      "ai_behavior": "frontliner",
+      "stats": {"hp": 750, "ad": 50, "armor": 50, "mr": 35, "as": 0.55, "range": 1, "mana": 80}
+    },
+    {
+      "config_id": "phantom_rogue",
+      "name": "Phantom Rogue",
+      "tier": 2,
+      "origin": "Shadow",
+      "class": "Assassin",
+      "traits": ["Shadow", "Assassin"],
+      "ability_id": "phantom_strike",
+      "ai_behavior": "assassin",
+      "stats": {"hp": 500, "ad": 70, "armor": 25, "mr": 20, "as": 0.85, "range": 1, "mana": 55}
+    },
+    {
+      "config_id": "wild_shaman",
+      "name": "Wild Shaman",
+      "tier": 2,
+      "origin": "Wild",
+      "class": "Mystic",
+      "traits": ["Wild", "Mystic"],
+      "ability_id": "totems",
+      "ai_behavior": "support",
+      "stats": {"hp": 600, "ad": 40, "ap": 60, "armor": 25, "mr": 35, "as": 0.6, "range": 2, "mana": 85}
+    },
+    {
+      "config_id": "dragon_lord",
+      "name": "Dragon Lord",
+      "tier": 3,
+      "origin": "Dragon",
+      "class": "Sorcerer",
+      "traits": ["Dragon", "Sorcerer"],
+      "ability_id": "dragon_breath",
+      "ai_behavior": "default",
+      "stats": {"hp": 700, "ad": 50, "ap": 100, "armor": 30, "mr": 40, "as": 0.6, "range": 2, "mana": 100}
+    },
+    {
+      "config_id": "storm_titan",
+      "name": "Storm Titan",
+      "tier": 3,
+      "origin": "Elemental",
+      "class": "Warrior",
+      "traits": ["Elemental", "Warrior"],
+      "ability_id": "thunder_slam",
+      "ai_behavior": "frontliner",
+      "stats": {"hp": 900, "ad": 70, "armor": 45, "mr": 30, "as": 0.6, "range": 1, "mana": 80}
+    },
+    {
+      "config_id": "void_assassin",
+      "name": "Void Assassin",
+      "tier": 4,
+      "origin": "Shadow",
+      "class": "Assassin",
+      "traits": ["Shadow", "Assassin"],
+      "ability_id": "void_strike",
+      "ai_behavior": "assassin",
+      "stats": {"hp": 650, "ad": 90, "armor": 30, "mr": 25, "as": 0.9, "range": 1, "mana": 50}
+    },
+    {
+      "config_id": "celestial_angel",
+      "name": "Celestial Angel",
+      "tier": 5,
+      "origin": "Spirit",
+      "class": "Mystic",
+      "traits": ["Spirit", "Mystic"],
+      "ability_id": "divine_intervention",
+      "ai_behavior": "support",
+      "stats": {"hp": 800, "ad": 50, "ap": 120, "armor": 35, "mr": 50, "as": 0.65, "range": 3, "mana": 120}
+    }
+  ]
+}
