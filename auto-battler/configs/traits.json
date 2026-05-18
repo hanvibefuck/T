@@ -1,0 +1,137 @@
+{
+  "traits": [
+    {
+      "trait_id": "Knight",
+      "name": "Knight",
+      "description": "Knights gain bonus armor and magic resist.",
+      "is_class": true,
+      "is_origin": false,
+      "tiers": [
+        {"count": 2, "name": "Bronze", "bonuses": [{"type": "flat_armor", "value": 25, "target": "holders"}, {"type": "flat_mr", "value": 15, "target": "holders"}]},
+        {"count": 4, "name": "Silver", "bonuses": [{"type": "flat_armor", "value": 50, "target": "holders"}, {"type": "flat_mr", "value": 30, "target": "holders"}]},
+        {"count": 6, "name": "Gold", "bonuses": [{"type": "flat_armor", "value": 80, "target": "holders"}, {"type": "flat_mr", "value": 50, "target": "holders"}]}
+      ]
+    },
+    {
+      "trait_id": "Assassin",
+      "name": "Assassin",
+      "description": "Assassins gain bonus crit chance and crit damage.",
+      "is_class": true,
+      "is_origin": false,
+      "tiers": [
+        {"count": 2, "name": "Bronze", "bonuses": [{"type": "percent_crit", "value": 15, "target": "holders"}]},
+        {"count": 4, "name": "Silver", "bonuses": [{"type": "percent_crit", "value": 35, "target": "holders"}]},
+        {"count": 6, "name": "Gold", "bonuses": [{"type": "percent_crit", "value": 55, "target": "holders"}]}
+      ]
+    },
+    {
+      "trait_id": "Ranger",
+      "name": "Ranger",
+      "description": "Rangers gain bonus attack speed.",
+      "is_class": true,
+      "is_origin": false,
+      "tiers": [
+        {"count": 2, "name": "Bronze", "bonuses": [{"type": "percent_as", "value": 20, "target": "holders"}]},
+        {"count": 4, "name": "Silver", "bonuses": [{"type": "percent_as", "value": 45, "target": "holders"}]}
+      ]
+    },
+    {
+      "trait_id": "Sorcerer",
+      "name": "Sorcerer",
+      "description": "Sorcerers grant bonus AP to all allies.",
+      "is_class": true,
+      "is_origin": false,
+      "tiers": [
+        {"count": 2, "name": "Bronze", "bonuses": [{"type": "flat_ap", "value": 25, "target": "team"}]},
+        {"count": 4, "name": "Silver", "bonuses": [{"type": "flat_ap", "value": 50, "target": "team"}]},
+        {"count": 6, "name": "Gold", "bonuses": [{"type": "flat_ap", "value": 80, "target": "team"}]}
+      ]
+    },
+    {
+      "trait_id": "Warrior",
+      "name": "Warrior",
+      "description": "Warriors gain bonus AD and HP.",
+      "is_class": true,
+      "is_origin": false,
+      "tiers": [
+        {"count": 2, "name": "Bronze", "bonuses": [{"type": "flat_ad", "value": 15, "target": "holders"}, {"type": "flat_hp", "value": 150, "target": "holders"}]},
+        {"count": 4, "name": "Silver", "bonuses": [{"type": "flat_ad", "value": 30, "target": "holders"}, {"type": "flat_hp", "value": 350, "target": "holders"}]}
+      ]
+    },
+    {
+      "trait_id": "Mystic",
+      "name": "Mystic",
+      "description": "Mystics grant magic resist to the entire team.",
+      "is_class": true,
+      "is_origin": false,
+      "tiers": [
+        {"count": 2, "name": "Bronze", "bonuses": [{"type": "flat_mr", "value": 30, "target": "team"}]},
+        {"count": 4, "name": "Silver", "bonuses": [{"type": "flat_mr", "value": 60, "target": "team"}]}
+      ]
+    },
+    {
+      "trait_id": "Kingdom",
+      "name": "Kingdom",
+      "description": "Kingdom units gain a shield at the start of combat.",
+      "is_origin": true,
+      "is_class": false,
+      "tiers": [
+        {"count": 2, "name": "Active", "bonuses": [{"type": "shield_on_combat", "value": 200, "target": "holders"}]},
+        {"count": 4, "name": "Enhanced", "bonuses": [{"type": "shield_on_combat", "value": 500, "target": "holders"}]}
+      ]
+    },
+    {
+      "trait_id": "Shadow",
+      "name": "Shadow",
+      "description": "Shadow units deal bonus damage for the first 5 seconds of combat.",
+      "is_origin": true,
+      "is_class": false,
+      "tiers": [
+        {"count": 2, "name": "Active", "bonuses": [{"type": "percent_damage", "value": 20, "target": "holders"}]},
+        {"count": 4, "name": "Enhanced", "bonuses": [{"type": "percent_damage", "value": 45, "target": "holders"}]}
+      ]
+    },
+    {
+      "trait_id": "Elemental",
+      "name": "Elemental",
+      "description": "Elemental units burn enemies on hit.",
+      "is_origin": true,
+      "is_class": false,
+      "tiers": [
+        {"count": 2, "name": "Active", "bonuses": [{"type": "flat_ap", "value": 20, "target": "holders"}]},
+        {"count": 3, "name": "Enhanced", "bonuses": [{"type": "flat_ap", "value": 50, "target": "holders"}]}
+      ]
+    },
+    {
+      "trait_id": "Wild",
+      "name": "Wild",
+      "description": "Wild units gain stacking attack speed on hit.",
+      "is_origin": true,
+      "is_class": false,
+      "tiers": [
+        {"count": 2, "name": "Active", "bonuses": [{"type": "percent_as", "value": 15, "target": "holders"}]},
+        {"count": 4, "name": "Enhanced", "bonuses": [{"type": "percent_as", "value": 30, "target": "team"}]}
+      ]
+    },
+    {
+      "trait_id": "Dragon",
+      "name": "Dragon",
+      "description": "Dragons gain massive ability power.",
+      "is_origin": true,
+      "is_class": false,
+      "tiers": [
+        {"count": 1, "name": "Active", "bonuses": [{"type": "flat_ap", "value": 50, "target": "holders"}]}
+      ]
+    },
+    {
+      "trait_id": "Spirit",
+      "name": "Spirit",
+      "description": "Spirit units heal at the start of combat.",
+      "is_origin": true,
+      "is_class": false,
+      "tiers": [
+        {"count": 2, "name": "Active", "bonuses": [{"type": "flat_mana", "value": 20, "target": "holders"}]}
+      ]
+    }
+  ]
+}
